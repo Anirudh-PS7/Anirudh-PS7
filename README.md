@@ -4,11 +4,11 @@
 
 ### `he/him` · 20 · Calicut, Kerala 🌴
 
-**currently turning boring university workflows into apps people actually want to open.**
+**building tools that solve real problems, starting with the ones that annoy me most.**
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Flutter+Developer;Python+%2F+Django;Building+CU-Notices+%F0%9F%9A%80;From+Calicut+with+code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Flutter+Developer;Python+%2F+FastAPI;Building+CU-Notify+%F0%9F%9A%80;From+Calicut+with+code" alt="Typing SVG" />
 
 </div>
 
@@ -20,17 +20,17 @@
 <tr>
 <td width="70%">
 
-### 📱 CU-Notices *(Private)*
+### 📱 CU Notify
 > An app that turns the **University of Calicut's notification portal** into something usable — clean, fast, mobile-first. No more squinting at a cluttered website to find out if your exam dates changed.
 
-**Stack:** Flutter · Python
+**Stack:** Flutter · Python · FastAPI
+
+**Live:** [cu-notify.anivi.workers.dev](https://cu-notify.anivi.workers.dev)
 
 </td>
 <td width="30%" align="center">
 
-`🔒 In Development`
-
-<br/>⚡ Shipping soon
+`✅ Live`
 
 </td>
 </tr>
@@ -41,8 +41,8 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,django,html,css,js,git,github,vscode" alt="Skills" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,figma,linux,bash" alt="More Skills" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,html,css,js,git,github,vscode" alt="Skills" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,figma,linux,bash" alt="More Skills" />
 </p>
 
 ---
@@ -54,7 +54,6 @@
 | 🔔 **School Smart Bell** | Automated school bell system — replaced manual ringing with scheduled, smart timing. |
 | 🔬 **Skin Sentinel Pro** | Skin disease detection tool using image analysis to flag conditions early. |
 
-> 📂 *My solo work is landing soon — first repos are on the way.*
 
 ---
 
@@ -67,9 +66,9 @@
 
 ## 🌱 Fun Facts
 
-- 🎯 Goal: ship **CU-Notices** before the next semester starts
+- 🚀 **CU-Notify is live** — serving CU students with cleaner notifications
 - 🎓 CU '26 alum building for the students still there
-- ☕ Fueled by chai and deadlines
+- ☕ Fueled by kaapi
 - 💡 Believes the best projects start from personal annoyance
 
 ---
