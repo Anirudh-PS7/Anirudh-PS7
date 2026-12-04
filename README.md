@@ -21,7 +21,7 @@
 <td width="70%">
 
 ### 📱 CU Notify
-> An app that turns the **University of Calicut's notification portal** into something usable — clean, fast, mobile-first. No more squinting at a cluttered website to find out if your exam dates changed.
+> An app that turns the **University of Calicut's notification portal** into something clean, fast, mobile-first. No need to squint at a cluttered website to find out if your exam dates changed.
 
 **Stack:** Flutter · Python · FastAPI
 
@@ -64,7 +64,7 @@
 
 ---
 
-## 🌱 Fun Facts
+## 👾 Stuff Corner
 
 - 🚀 **CU-Notify is live** — serving CU students with cleaner notifications
 - 🎓 CU '26 alum building for the students still there
